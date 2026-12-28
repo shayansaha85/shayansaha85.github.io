@@ -3,496 +3,294 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Shayan Saha, Site Reliability Engineer">
-    <title>Shayan</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <meta name="description" content="Shayan Saha is a Technical Lead in Site Reliability Engineering and DevOps, working on observability, incident remediation, chaos engineering, CI/CD and Python automation.">
+    <title>Shayan Saha, Site Reliability Engineer</title>
+    <script>if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';</script>
+    <link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="assets/my_dp.png" type="image/x-icon">
-
+    <link rel="icon" href="assets/my_dp.png" type="image/png">
 </head>
 <body>
-    <canvas id="rain-left" class="coding-rain"></canvas>
-    <canvas id="rain-right" class="coding-rain"></canvas>
-    
-    <nav class="navbar" id="navbar">
-        <div class="nav-content">
-            <a href="#" class="logo"><span id="typing-text"></span><span class="cursor">_</span></a>
-            
-            <div class="mobile-menu-btn" id="mobile-menu-btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="navbar" aria-label="Main">
+        <div class="wrap nav-content">
+            <a href="#main" class="logo">Shayan Saha</a>
             <ul class="nav-links" id="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="blog.html">Blog</a></li>
-                <li>
-                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
-                        <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="display: none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-                        <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-                    </button>
-                </li>
+                <li><a href="https://tally.so/r/5B50Kb" target="_blank" rel="noopener" class="button">Send a note</a></li>
             </ul>
+            <div class="nav-tools">
+                <button id="theme-toggle" class="icon-button" aria-label="Switch between light and dark">
+                    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                </button>
+                <button id="menu-button" class="icon-button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg>
+                </button>
+            </div>
         </div>
     </nav>
 
-    <header class="hero" id="home">
-        <div class="container hero-container fade-in">
-            <div class="hero-content">
-                <p class="greeting">Hello, world! I am</p>
-                <h1>Shayan Saha</h1>
-                <h2 class="role">Site Reliability Engineer</h2>
-                <p class="summary">
-                    Architecting & scaling Observability, AIOps, and DevOps solutions. <br>
-                    Bridging the gap between development and operations to build systems that are reliable, scalable, and self-healing.
-                </p>
-                <div class="cta-group">
-                    <a href="#projects" class="btn primary">View Projects</a>
+    <main id="main">
+        <header class="hero">
+            <div class="wrap hero-text">
+                <div>
+                    <h1>Shayan Saha</h1>
+                    <p class="role">Site Reliability and DevOps Engineer. <br>Technical Lead at LTM.</p>
                 </div>
-                <div class="hero-socials fade-in">
-                    <a href="https://linkedin.com/in/shayansaha85" target="_blank" title="LinkedIn" aria-label="LinkedIn">
-                        <img src="assets/linkedin.png" alt="LinkedIn" width="40" height="40">
-                    </a>
-                    <a href="https://x.com/shayansaha85" target="_blank" title="X" aria-label="X">
-                        <img src="assets/x.png" alt="X" width="40" height="40">
-                    </a>
-                    <a href="https://reddit.com/user/shayansaha85" target="_blank" title="Reddit" aria-label="Reddit">
-                        <img src="assets/reddit.png" alt="Reddit" width="40" height="40">
-                    </a>
-                    <a href="https://bsky.app/profile/shayandev.bsky.social" target="_blank" title="Bluesky" aria-label="Bluesky">
-                        <img src="assets/bluesky.png" alt="Bluesky" width="40" height="40">
-                    </a>
-                    <a href="https://github.com/shayansaha85" target="_blank" title="GitHub" aria-label="GitHub">
-                        <img src="assets/github.png" alt="GitHub" width="40" height="40">
-                    </a>
+                <div class="hero-side">
+                    <p>I trained as a civil engineer. Now I load-test software instead of structures: break it on purpose, watch where the stress goes, and automate the repair.</p>
+                    <div class="actions">
+                        <a href="#projects" class="button solid">See projects</a>
+                        <a href="mailto:shayansaha.con@gmail.com" class="button">Email me</a>
+                    </div>
                 </div>
             </div>
+            <div class="pile">
+                <canvas id="pile" aria-hidden="true"></canvas>
+                <img id="pile-face" src="assets/my_dp.png" alt="" hidden>
+            </div>
+        </header>
+        <div class="wrap pile-bar" hidden>
+            <p>Click a disc to take it out, or drag one with your mouse. The others pick up its load, and a replacement drops in.</p>
+            <div class="legend"><span>Less load</span><span id="pile-legend"></span><span>More</span></div>
+            <button id="pile-remove" class="button">Take out the most loaded</button>
         </div>
-        <div class="hero-decoration"></div>
-    </header>
 
-    <section id="about" class="section bg-alt">
-        <div class="container fade-in">
-            <h2 class="section-title"><span>About Me</span></h2>
-            <div class="about-grid">
-                <div class="about-text card">
-                    <p>Site Reliability Engineer with 5+ years of experience architecting and scaling Observability, AIOps, and DevOps solutions across distributed systems.</p>
-                    <p>Demonstrated ability to dramatically reduce operational downtime including a 93% reduction in incident-driven disruptions through intelligent automation and proactive monitoring strategies. Skilled in building robust Python-driven automation pipelines, integrating CI/CD workflows, and delivering end-to-end visibility across complex infrastructure.</p>
-                    
-                    <div class="contact-info">
-                        <div class="info-item">
-                            <span class="info-label"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px; color: var(--accent-1);"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></span>
-                            <a href="mailto:shayansaha.con@gmail.com">shayansaha.con@gmail.com / shayan851997@gmail.com</a>
+        <section id="about" class="section wrap" aria-label="About">
+            <p class="statement">In <strong>6+ years</strong> I have brought observability to <strong>240+ applications</strong>, automated monitoring across <strong>2,000+ hosts</strong>, moved <strong>3,000 GitHub repositories</strong> end to end and reduced downtime by <strong>up to 93%</strong>. I build tools for automated incident remediation, DORA metrics and FinOps.</p>
+        </section>
+
+        <section id="experience" aria-labelledby="experience-title">
+            <div class="current">
+                <div class="wrap">
+                    <div class="role-head">
+                        <h2 id="experience-title">What I do at LTM</h2>
+                        <p>Technical Lead (SRE), Aug 2026 to present. LTM was formerly LTIMindtree.</p>
+                    </div>
+                    <dl class="built">
+                        <div>
+                            <dt>SRE IntelliOps</dt>
+                            <dd>An AIOps tool that identifies incidents at source and remediates them automatically with Amazon Bedrock Agents. I developed features for it.</dd>
                         </div>
-                        <div class="info-item">
-                            <span class="info-label"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px; color: var(--accent-1);"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></span>
-                            <span>07980919179</span>
+                        <div>
+                            <dt>ChaosQuake</dt>
+                            <dd>A chaos engineering tool for infrastructure, Kubernetes clusters, CI/CD pipelines and AI agents, with Game Days, test suites, scheduled experiments and reporting.</dd>
                         </div>
-                    </div>
-                </div>
-                <div class="about-side" style="display: flex; flex-direction: column; gap: 2rem;">
-                    <div class="about-illustration">
-                        <img src="https://i.giphy.com/qgQUggAC3Pfv687qPC.webp" alt="SRE and Cloud Architecture Illustration" style="width: 100%; height: auto; display: block; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1)); border-radius: 16px;">
-                    </div>
-
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="certifications" class="section">
-        <div class="container fade-in">
-            <h2 class="section-title"><span>Certifications</span></h2>
-            <div class="certifications-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;">
-                
-                <div class="card gradient-border cert-card">
-                    <img src="assets/new_relic.png" alt="New Relic" class="cert-logo">
-                    <div class="cert-card-content">
-                        <h4>Full-Stack Observability Practitioner</h4>
-                        <span>New Relic</span>
-                        <a href="https://www.credential.net/151cd0ac-4302-401f-8b85-cd2f4e26d80a#acc.hELlMsHW" target="_blank" class="btn secondary cert-btn">Verify it</a>
-                    </div>
-                </div>
-                
-                <div class="card gradient-border cert-card">
-                    <img src="assets/gremlin.png" alt="Gremlin" class="cert-logo">
-                    <div class="cert-card-content">
-                        <h4>Chaos Engineering Practitioner</h4>
-                        <span>Gremlin</span>
-                        <a href="https://www.credential.net/92fbe48d-55db-4003-9b7e-30216db7097b#acc.ARSpGe3a" target="_blank" class="btn secondary cert-btn">Verify it</a>
-                    </div>
-                </div>
-
-                <div class="card gradient-border cert-card">
-                    <img src="assets/gremlin.png" alt="Gremlin" class="cert-logo">
-                    <div class="cert-card-content">
-                        <h4>Chaos Engineering Professional</h4>
-                        <span>Gremlin</span>
-                        <a href="https://www.credential.net/5b17c3fb-ae56-4541-9e3d-75670eea7979#acc.CFkpvGtl" target="_blank" class="btn secondary cert-btn">Verify it</a>
-                    </div>
-                </div>
-
-
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="section">
-        <div class="container fade-in">
-            <h2 class="section-title"><span>Technical Arsenal</span></h2>
-            <div class="skills-grid">
-                <div class="skill-category card">
-                    <h3>Languages & Frameworks</h3>
-                    <div class="badges">
-                        <span class="badge">Python</span>
-                        <span class="badge">JavaScript</span>
-                        <span class="badge">Golang (Learning)</span>
-                        <span class="badge">Flask</span>
-                        <span class="badge">FastAPI</span>
-                        <span class="badge">Selenium</span>
-                        <span class="badge">Playwright</span>
-                    </div>
-                </div>
-                <div class="skill-category card">
-                    <h3>DevOps & Observability</h3>
-                    <div class="badges">
-                        <span class="badge">New Relic</span>
-                        <span class="badge">Datadog</span>
-                        <span class="badge">Zabbix</span>
-                        <span class="badge">Thousand Eyes</span>
-                        <span class="badge">Grafana</span>
-                        <span class="badge">Prometheus</span>
-                        <span class="badge">Jenkins</span>
-                        <span class="badge">GitHub Actions</span>
-                        <span class="badge">GitLab CI/CD</span>
-                        <span class="badge">Docker</span>
-                        <span class="badge">Terraform</span>
-                        <span class="badge">Ansible</span>
-                        <span class="badge">Gremlin</span>
-                        <span class="badge">Chaos Toolkit</span>
-                    </div>
-                </div>
-                <div class="skill-category card">
-                    <h3>Databases & Tools</h3>
-                    <div class="badges">
-                        <span class="badge">MySQL</span>
-                        <span class="badge">SQLite</span>
-                        <span class="badge">MongoDB</span>
-                        <span class="badge">PostgreSQL</span>
-                        <span class="badge">LoadRunner</span>
-                        <span class="badge">JMeter</span>
-                        <span class="badge">Linux / Unix</span>
-                        <span class="badge">Git</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skills-carousel-container" style="margin-top: 4rem;">
-                <div class="skills-carousel-track">
-                    <img src="assets/skills/ansible.png" alt="Ansible" title="Ansible">
-                    <img src="assets/skills/chaostoolkit.png" alt="Chaos Toolkit" title="Chaos Toolkit">
-                    <img src="assets/skills/datadog.png" alt="Datadog" title="Datadog">
-                    <img src="assets/skills/docker.png" alt="Docker" title="Docker">
-                    <img src="assets/skills/fastapi.png" alt="FastAPI" title="FastAPI">
-                    <img src="assets/skills/flask.png" alt="Flask" title="Flask">
-                    <img src="assets/skills/git.png" alt="Git" title="Git">
-                    <img src="assets/skills/githubActions.png" alt="GitHub Actions" title="GitHub Actions">
-                    <img src="assets/skills/gitlab.png" alt="GitLab" title="GitLab">
-                    <img src="assets/skills/golang.png" alt="Golang" title="Golang">
-                    <img src="assets/skills/grafana.png" alt="Grafana" title="Grafana">
-                    <img src="assets/skills/gremlin.png" alt="Gremlin" title="Gremlin">
-                    <img src="assets/skills/javascript.png" alt="JavaScript" title="JavaScript">
-                    <img src="assets/skills/jenkins.png" alt="Jenkins" title="Jenkins">
-                    <img src="assets/skills/jmeter.png" alt="JMeter" title="JMeter">
-                    <img src="assets/skills/linux.png" alt="Linux" title="Linux">
-                    <img src="assets/skills/loadrunner.png" alt="LoadRunner" title="LoadRunner">
-                    <img src="assets/skills/mongodb.png" alt="MongoDB" title="MongoDB">
-                    <img src="assets/skills/mysql.png" alt="MySQL" title="MySQL">
-                    <img src="assets/skills/new_relic.png" alt="New Relic" title="New Relic">
-                    <img src="assets/skills/playwright.png" alt="Playwright" title="Playwright">
-                    <img src="assets/skills/postgresql.png" alt="PostgreSQL" title="PostgreSQL">
-                    <img src="assets/skills/prometheus.png" alt="Prometheus" title="Prometheus">
-                    <img src="assets/skills/python.png" alt="Python" title="Python">
-                    <img src="assets/skills/selenium.png" alt="Selenium" title="Selenium">
-                    <img src="assets/skills/sqlite.png" alt="SQLite" title="SQLite">
-                    <img src="assets/skills/terraform.png" alt="Terraform" title="Terraform">
-                    <img src="assets/skills/thousandeyes.png" alt="ThousandEyes" title="ThousandEyes">
-                    <img src="assets/skills/zabbix.png" alt="Zabbix" title="Zabbix">
-                    <!-- Duplicate for seamless scroll -->
-                    <img src="assets/skills/ansible.png" alt="Ansible" title="Ansible">
-                    <img src="assets/skills/chaostoolkit.png" alt="Chaos Toolkit" title="Chaos Toolkit">
-                    <img src="assets/skills/datadog.png" alt="Datadog" title="Datadog">
-                    <img src="assets/skills/docker.png" alt="Docker" title="Docker">
-                    <img src="assets/skills/fastapi.png" alt="FastAPI" title="FastAPI">
-                    <img src="assets/skills/flask.png" alt="Flask" title="Flask">
-                    <img src="assets/skills/git.png" alt="Git" title="Git">
-                    <img src="assets/skills/githubActions.png" alt="GitHub Actions" title="GitHub Actions">
-                    <img src="assets/skills/gitlab.png" alt="GitLab" title="GitLab">
-                    <img src="assets/skills/golang.png" alt="Golang" title="Golang">
-                    <img src="assets/skills/grafana.png" alt="Grafana" title="Grafana">
-                    <img src="assets/skills/gremlin.png" alt="Gremlin" title="Gremlin">
-                    <img src="assets/skills/javascript.png" alt="JavaScript" title="JavaScript">
-                    <img src="assets/skills/jenkins.png" alt="Jenkins" title="Jenkins">
-                    <img src="assets/skills/jmeter.png" alt="JMeter" title="JMeter">
-                    <img src="assets/skills/linux.png" alt="Linux" title="Linux">
-                    <img src="assets/skills/loadrunner.png" alt="LoadRunner" title="LoadRunner">
-                    <img src="assets/skills/mongodb.png" alt="MongoDB" title="MongoDB">
-                    <img src="assets/skills/mysql.png" alt="MySQL" title="MySQL">
-                    <img src="assets/skills/new_relic.png" alt="New Relic" title="New Relic">
-                    <img src="assets/skills/playwright.png" alt="Playwright" title="Playwright">
-                    <img src="assets/skills/postgresql.png" alt="PostgreSQL" title="PostgreSQL">
-                    <img src="assets/skills/prometheus.png" alt="Prometheus" title="Prometheus">
-                    <img src="assets/skills/python.png" alt="Python" title="Python">
-                    <img src="assets/skills/selenium.png" alt="Selenium" title="Selenium">
-                    <img src="assets/skills/sqlite.png" alt="SQLite" title="SQLite">
-                    <img src="assets/skills/terraform.png" alt="Terraform" title="Terraform">
-                    <img src="assets/skills/thousandeyes.png" alt="ThousandEyes" title="ThousandEyes">
-                    <img src="assets/skills/zabbix.png" alt="Zabbix" title="Zabbix">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="experience" class="section bg-alt">
-        <div class="container fade-in">
-            <h2 class="section-title"><span>Professional Experience</span></h2>
-            <div class="timeline">
-                
-                <div class="timeline-item card">
-                    <div class="timeline-date">Aug 2024 - Present</div>
-                    <div class="timeline-content">
-                        <h3>Software Engineer (SRE)</h3>
-                        <h4>Tata Consultancy Services</h4>
-                        <ul>
-                            <li>Implemented end-to-end observability solutions for 96 applications using New Relic.</li>
-                            <li>Automated monitoring setup across 90% of infrastructure, improving scalability and consistency.</li>
-                            <li>Developed 150+ automated synthetic test scripts, reducing downtime by 90%.</li>
-                            <li>Built Python-based automation tools reducing manual effort by 95%.</li>
-                            <li>Created API monitoring and validation automation pipelines.</li>
-                            <li>Automated infra-level chaos engineering experiments across Linux, AIX, and Windows systems.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item card">
-                    <div class="timeline-date">Sep 2020 - Jul 2024</div>
-                    <div class="timeline-content">
-                        <h3>Analyst Programmer</h3>
-                        <h4>Wipro Technologies</h4>
-                        <ul>
-                            <li>Implemented observability for 150+ applications, reducing downtime by 93%.</li>
-                            <li>Automated monitoring setup across 2000+ hosts.</li>
-                            <li>Developed 300+ synthetic automation scripts for real-user simulation.</li>
-                            <li>Automated API testing workflows using Python.</li>
-                            <li>Led automated load and stress testing using JMeter & LoadRunner, improving stability by 40%.</li>
-                            <li>Built automation frameworks for testing, reporting, and analysis.</li>
-                            <li>Integrated testing and monitoring into CI/CD pipelines (Jenkins).</li>
-                        </ul>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="section">
-        <div class="container fade-in">
-            <h2 class="section-title"><span>Signature Projects</span></h2>
-            <div class="projects-grid signature-projects">
-                
-                <!-- Signature Project 1: Orcafile -->
-                <div class="project-card card signature-card">
-                    <div class="project-header">
-                        <div class="folder-icon">
-                            <img src="https://raw.githubusercontent.com/shayansaha85/orcafile/master/orcafile_logo.ico" alt="Orcafile Logo" width="40" height="40" class="project-logo">
+                        <div>
+                            <dt>GitHub migration for Sonova</dt>
+                            <dd>3,000 repositories moved end to end, using a custom audit and migration tool built on GitHub Enterprise Importer and a multi-threaded Git LFS migration tool.</dd>
                         </div>
-                        <div class="project-links" style="display: flex; gap: 1rem;">
-                            <a href="https://shayansaha85.github.io/orcafile-site" target="_blank" class="github-link" aria-label="Website Link" title="Website">
-                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                            </a>
-                            <a href="https://github.com/shayansaha85/orcafile" target="_blank" class="github-link" aria-label="GitHub Link" title="GitHub Repo">
-                                <img src="assets/github.png" alt="GitHub" width="22" height="22">
-                            </a>
+                        <div>
+                            <dt>AI agent observability</dt>
+                            <dd>A tool that monitors AI agents on Amazon Bedrock, Azure AI Foundry, Google Vertex AI and self-hosted environments.</dd>
                         </div>
-                    </div>
-                    <h3>Orcafile</h3>
-                    <p>Cross-platform desktop application that scans and organizes files by extension using a multi-threaded indexing engine, providing intuitive large file and storage consumption analysis.</p>
-                    <ul class="project-tech">
-                        <li>Python</li>
-                        <li>PyQt6</li>
-                        <li>Multi-threading</li>
-                        <li>File System Analysis</li>
+                        <div>
+                            <dt>Cloud cost analysis</dt>
+                            <dd>A FinOps tool with an AI chatbot that helps teams optimize their cloud infrastructure spend.</dd>
+                        </div>
+                        <div>
+                            <dt>DORA metrics dashboard</dt>
+                            <dd>Fetches and visualizes live software delivery performance data.</dd>
+                        </div>
+                        <div>
+                            <dt>Opsera and Forge AI</dt>
+                            <dd>A key role in deploying partner Opsera’s DevOps platform and Forge AI for multiple clients.</dd>
+                        </div>
+                        <div>
+                            <dt>SRE assessment</dt>
+                            <dd>Streamlines SRE enablement questionnaires for customers and internal teams.</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+            <div class="wrap earlier">
+                <article>
+                    <h3>Tata Consultancy Services</h3>
+                    <p>Software Engineer (SRE), Aug 2024 to Aug 2026</p>
+                    <ul>
+                        <li>End-to-end observability for 96 applications using New Relic</li>
+                        <li>150+ automated synthetic test scripts, reducing downtime by 90%</li>
+                        <li>Monitoring setup automated across 90% of infrastructure</li>
+                        <li>Chaos experiments automated across Linux, AIX and Windows</li>
+                        <li>Python automation tools that cut manual effort by 95%</li>
+                        <li>Automation pipelines for API monitoring and validation</li>
                     </ul>
-                </div>
-
-                <!-- Signature Project 2: Cronfrog -->
-                <div class="project-card card signature-card">
-                    <div class="project-header">
-                        <div class="folder-icon">
-                            <img src="https://raw.githubusercontent.com/shayansaha85/cronfrog/master/docs/cronfrog_logo.png" alt="Cronfrog Logo" width="40" height="40" class="project-logo">
-                        </div>
-                        <div class="project-links" style="display: flex; gap: 1rem;">
-                            <a href="https://shayansaha85.github.io/cronfrog-site" target="_blank" class="github-link" aria-label="Website Link" title="Website">
-                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                            </a>
-                            <a href="https://github.com/shayansaha85/cronfrog" target="_blank" class="github-link" aria-label="GitHub Link" title="GitHub Repo">
-                                <img src="assets/github.png" alt="GitHub" width="22" height="22">
-                            </a>
-                        </div>
-                    </div>
-                    <h3>Cronfrog</h3>
-                    <p>Self-hosted job scheduling platform integrated with APScheduler. Features a FastAPI backend providing REST APIs for robust cron-based and interval-based job management.</p>
-                    <ul class="project-tech">
-                        <li>Python</li>
-                        <li>FastAPI</li>
-                        <li>APScheduler</li>
-                        <li>REST API</li>
+                </article>
+                <article>
+                    <h3>Wipro Technologies</h3>
+                    <p>Analyst Programmer, Sep 2020 to Jul 2024</p>
+                    <ul>
+                        <li>Observability for 150+ applications, reducing downtime by 93%</li>
+                        <li>Monitoring setup automated across 2,000+ hosts</li>
+                        <li>300+ synthetic scripts simulating real users</li>
+                        <li>Performance testing led with JMeter and LoadRunner, improving stability by 40%</li>
+                        <li>Testing and monitoring integrated into Jenkins CI/CD pipelines</li>
+                        <li>API testing workflows automated with Postman and Python</li>
+                        <li>Automation frameworks for testing, reporting and analysis</li>
                     </ul>
-                </div>
+                </article>
             </div>
+        </section>
 
-            <h2 class="section-title mt-4" style="margin-top: 5rem;"><span>Other Featured Projects</span></h2>
-            <div class="projects-grid">
-                
-                <!-- Project 1 -->
-                <div class="project-card card">
-                    <div class="project-header">
-                        <div class="folder-icon">
-                            <span style="font-family: var(--font-mono); font-size: 1.8rem; font-weight: bold; color: var(--accent-1); letter-spacing: -2px;">&lt;/&gt;</span>
-                        </div>
-                        <a href="https://github.com/shayansaha85/HammerAPI" target="_blank" class="github-link" aria-label="GitHub Link">
-                            <img src="assets/github.png" alt="GitHub" width="22" height="22">
-                        </a>
-                    </div>
+        <section id="projects" class="section wrap" aria-labelledby="projects-title">
+            <h2 id="projects-title">Tools I’ve built</h2>
+            <div class="shown">
+                <article>
+                    <a class="shot" href="https://github.com/shayansaha85/seesys" target="_blank" rel="noopener" aria-label="Open SeeSys"><img src="assets/projects/seesys.webp" alt="SeeSys running in a terminal, with CPU, memory, disk, network and GPU panels" loading="lazy"></a>
+                    <h3>SeeSys</h3>
+                    <p>A terminal-based infrastructure monitor. Real-time CPU, memory, disk, network and GPU usage, with process lists, sensor details and historical graphs.</p>
+                    <p class="made">Python, Rich, psutil</p>
+                    <div class="links"><a href="https://github.com/shayansaha85/seesys" target="_blank" rel="noopener">Source</a></div>
+                </article>
+                <article>
+                    <a class="shot" href="https://shayansaha85.github.io/cronfrog-site" target="_blank" rel="noopener" aria-label="Open CronFrog"><img src="assets/projects/cronfrog.webp" alt="CronFrog new job form with a cron schedule set to every minute" loading="lazy"></a>
+                    <h3>CronFrog</h3>
+                    <p>A job scheduler with a web interface for running shell commands and scripts on cron schedules. Supports time zones, job history and live log streaming.</p>
+                    <p class="made">Python, FastAPI, APScheduler, WebSockets, SQLite</p>
+                    <div class="links"><a href="https://shayansaha85.github.io/cronfrog-site" target="_blank" rel="noopener">Website</a><a href="https://github.com/shayansaha85/cronfrog" target="_blank" rel="noopener">Source</a></div>
+                </article>
+                <article>
+                    <a class="shot" href="https://github.com/shayansaha85/hammerAPI" target="_blank" rel="noopener" aria-label="Open HammerAPI"><img src="assets/projects/hammerapi.webp" alt="A HammerAPI report with latency percentiles and charts" loading="lazy"></a>
                     <h3>HammerAPI</h3>
-                    <p>A lightweight, multi-threaded Python library for API performance and load testing. Features real-time system impact analysis (CPU & RAM) and interactive HTML report generation.</p>
-                    <ul class="project-tech">
-                        <li>Python</li>
-                        <li>Multi-threading</li>
-                        <li>REST APIs</li>
-                        <li>HTML Reporting</li>
-                    </ul>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card card">
-                    <div class="project-header">
-                        <div class="folder-icon">
-                            <span style="font-family: var(--font-mono); font-size: 1.8rem; font-weight: bold; color: var(--accent-1); letter-spacing: -2px;">&lt;/&gt;</span>
-                        </div>
-                        <a href="https://github.com/shayansaha85/Foring" target="_blank" class="github-link" aria-label="GitHub Link">
-                            <img src="assets/github.png" alt="GitHub" width="22" height="22">
-                        </a>
+                    <p>A multi-threaded API load testing library. Reports throughput, errors and P90, P95 and P99 latency with CPU and RAM usage in an HTML dashboard.</p>
+                    <p class="made">Python, HTTPX, psutil</p>
+                    <div class="links"><a href="https://pypi.org/project/hammerAPI-tool/" target="_blank" rel="noopener">PyPI</a><a href="https://github.com/shayansaha85/hammerAPI" target="_blank" rel="noopener">Source</a></div>
+                </article>
+                <article>
+                    <a class="shot" href="https://shayansaha85.github.io/orcafile-site" target="_blank" rel="noopener" aria-label="Open Orcafile"><img src="assets/projects/orcafile.webp" alt="Orcafile grouping files by extension, in dark and light themes" loading="lazy"></a>
+                    <h3>Orcafile</h3>
+                    <p>A cross-platform desktop app that scans a folder or drive, groups files by extension and supports search, size sorting and bulk deletion.</p>
+                    <p class="made">Python, PyQt6</p>
+                    <div class="links"><a href="https://shayansaha85.github.io/orcafile-site" target="_blank" rel="noopener">Website</a><a href="https://github.com/shayansaha85/orcafile" target="_blank" rel="noopener">Source</a></div>
+                </article>
+            </div>
+            <ul class="more">
+                <li>
+                    <h3>Infra-Chaos Studio</h3>
+                    <div>
+                        <p>A web-based chaos engineering platform. It connects to remote machines over SSH and injects CPU, memory and disk stress or random spikes to test resilience. Includes a log cleanup utility for SRE teams.</p>
+                        <p class="made">Python, Flask, Paramiko</p>
                     </div>
+                    <div class="links"><a href="https://github.com/shayansaha85/inhouse-infra-chaos-studio" target="_blank" rel="noopener">Source</a></div>
+                </li>
+                <li>
+                    <h3>Auto Alert Enabler/Disabler</h3>
+                    <div>
+                        <p>Disables and re-enables New Relic alert conditions on a daily schedule, preventing unnecessary alerts during maintenance windows and off-hours.</p>
+                        <p class="made">Python, NerdGraph API, Pandas</p>
+                    </div>
+                </li>
+                <li>
                     <h3>Foring</h3>
-                    <p>Lightweight Python utility library simplifying file I/O with smart `read()` and `write()` functions. Features auto-detection of file extensions to eliminate complex serialization handling.</p>
-                    <ul class="project-tech">
-                        <li>Python</li>
-                        <li>File I/O</li>
-                        <li>Serialization</li>
-                    </ul>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="project-card card">
-                    <div class="project-header">
-                        <div class="folder-icon">
-                            <span style="font-family: var(--font-mono); font-size: 1.8rem; font-weight: bold; color: var(--accent-1); letter-spacing: -2px;">&lt;/&gt;</span>
-                        </div>
-                        <a href="https://github.com/shayansaha85/Seesys" target="_blank" class="github-link" aria-label="GitHub Link">
-                            <img src="assets/github.png" alt="GitHub" width="22" height="22">
-                        </a>
+                    <div>
+                        <p>A file handling library that reads and writes JSON, YAML, CSV, XML and other formats through two functions, detecting the format from the file extension.</p>
+                        <p class="made">Python, PyYAML</p>
                     </div>
-                    <h3>Seesys</h3>
-                    <p>Terminal-based real-time infrastructure monitoring tool for headless environments. Diagnoses performance bottlenecks using a rich terminal interface for CPU, RAM, disk, and network visibility.</p>
-                    <ul class="project-tech">
-                        <li>Python</li>
-                        <li>Rich</li>
-                        <li>psutil</li>
-                        <li>System Monitoring</li>
-                    </ul>
-                </div>
+                    <div class="links"><a href="https://pypi.org/project/PyMyForing/" target="_blank" rel="noopener">PyPI</a><a href="https://github.com/shayansaha85/foring" target="_blank" rel="noopener">Source</a></div>
+                </li>
+            </ul>
+        </section>
 
-                <!-- Project 7 -->
-                <div class="project-card card">
-                    <div class="project-header">
-                        <div class="folder-icon">
-                            <span style="font-family: var(--font-mono); font-size: 1.8rem; font-weight: bold; color: var(--accent-1); letter-spacing: -2px;">&lt;/&gt;</span>
-                        </div>
-                        <a href="https://github.com/shayansaha85/chaos-gen-ai-implementation" target="_blank" class="github-link" aria-label="GitHub Link">
-                            <img src="assets/github.png" alt="GitHub" width="22" height="22">
-                        </a>
-                    </div>
-                    <h3>Chaos + GenAI</h3>
-                    <p>MongoDB Chaos Intelligence Platform. Bridges traditional chaos engineering with Generative AI (GPT-3.5-turbo) to execute experiments and generate intelligent insights and root cause summaries.</p>
-                    <ul class="project-tech">
-                        <li>Python</li>
-                        <li>MongoDB</li>
-                        <li>OpenAI GPT-3.5-turbo</li>
-                    </ul>
+        <section id="skills" class="section wrap" aria-labelledby="skills-title">
+            <h2 id="skills-title">What I work with</h2>
+            <dl class="rows">
+                <div>
+                    <dt>Programming and backend</dt>
+                    <dd>Python, JavaScript, Node.js, FastAPI, Flask, GraphQL, WebSockets</dd>
                 </div>
-
-                <!-- Project 8 -->
-                <div class="project-card card">
-                    <div class="project-header">
-                        <div class="folder-icon">
-                            <span style="font-family: var(--font-mono); font-size: 1.8rem; font-weight: bold; color: var(--accent-1); letter-spacing: -2px;">&lt;/&gt;</span>
-                        </div>
-                        <a href="https://github.com/shayansaha85/inhouse-infra-chaos-studio" target="_blank" class="github-link" aria-label="GitHub Link">
-                            <img src="assets/github.png" alt="GitHub" width="22" height="22">
-                        </a>
-                    </div>
-                    <h3>OS Chaos Studio</h3>
-                    <p>UI-based chaos testing tool executing infra-level experiments on remote servers via SSH. Supports CPU, memory, disk, and network latency chaos for comprehensive infrastructure stress testing.</p>
-                    <ul class="project-tech">
-                        <li>Python</li>
-                        <li>OpenSSH</li>
-                        <li>stress-ng</li>
-                    </ul>
+                <div>
+                    <dt>SRE</dt>
+                    <dd>Incident management, automated remediation, AIOps, chaos engineering, synthetic monitoring</dd>
                 </div>
+                <div>
+                    <dt>Observability</dt>
+                    <dd>New Relic, Datadog, ThousandEyes, NerdGraph API, AI agent observability</dd>
+                </div>
+                <div>
+                    <dt>DevOps and CI/CD</dt>
+                    <dd>Jenkins, GitHub, GitLab, Docker, Terraform, Ansible, Opsera, Forge, GitHub Enterprise Importer, Git, DORA metrics</dd>
+                </div>
+                <div>
+                    <dt>Cloud and AI</dt>
+                    <dd>AWS S3, EC2 and ECS, Amazon Bedrock, Azure AI Foundry, Google Vertex AI, FinOps, cloud cost optimization</dd>
+                </div>
+                <div>
+                    <dt>Testing</dt>
+                    <dd>JMeter, LoadRunner, BlazeMeter, Selenium, Playwright, Pytest, Postman</dd>
+                </div>
+                <div>
+                    <dt>Systems and databases</dt>
+                    <dd>Linux, AIX, Windows, MySQL, MongoDB, SQLite, Jira</dd>
+                </div>
+            </dl>
+        </section>
 
+        <section id="certifications" class="section wrap" aria-labelledby="certifications-title">
+            <h2 id="certifications-title">Certifications and degree</h2>
+            <div class="proof">
+                <ul>
+                    <li><strong>Full-Stack Observability Practitioner</strong><span>New Relic</span><a href="https://www.credential.net/151cd0ac-4302-401f-8b85-cd2f4e26d80a#acc.hELlMsHW" target="_blank" rel="noopener" aria-label="Verify Full-Stack Observability Practitioner">Verify</a></li>
+                    <li><strong>Chaos Engineering Professional</strong><span>Gremlin</span><a href="https://www.credential.net/5b17c3fb-ae56-4541-9e3d-75670eea7979#acc.CFkpvGtl" target="_blank" rel="noopener" aria-label="Verify Chaos Engineering Professional">Verify</a></li>
+                    <li><strong>Chaos Engineering Practitioner</strong><span>Gremlin</span><a href="https://www.credential.net/92fbe48d-55db-4003-9b7e-30216db7097b#acc.ARSpGe3a" target="_blank" rel="noopener" aria-label="Verify Chaos Engineering Practitioner">Verify</a></li>
+                    <li><strong>Advanced JMeter</strong></li>
+                </ul>
+                <div class="education">
+                    <h3>B.Tech in Civil Engineering</h3>
+                    <p>National Institute of Technology Agartala<br>Graduated 2020, CGPA 7.8</p>
+                </div>
             </div>
-            
-        </div>
-    </section>
+        </section>
 
-    <footer>
-        <div class="container" style="display: flex; flex-direction: column; align-items: center; gap: 2rem;">
-            <a href="https://tally.so/r/5B50Kb" target="_blank" rel="noopener noreferrer" class="nav-contact-btn" style="width: 140px; height: 44px; font-size: 1rem;">
-                <span class="btn-text">Send a note</span>
-                <span class="btn-icon">
-                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
-                </span>
-            </a>
-            <div class="footer-socials">
-                <a href="https://github.com/shayansaha85" target="_blank" title="GitHub" aria-label="GitHub">
-                    <img src="assets/github.png" alt="GitHub" width="28" height="28" style="border-radius: 4px;">
+        <section id="writing" class="section wrap" aria-labelledby="writing-title">
+            <h2 id="writing-title">From the blog</h2>
+            <div class="rows posts">
+                <a href="blogs/blog-3.html">
+                    <time datetime="2026-07-12">July 12, 2026</time>
+                    <div>
+                        <h3>Turn a Laptop into an On-Premises Server</h3>
+                        <p>A comprehensive guide on hosting websites from your laptop, including architecture, OS setup, reverse proxying, and dealing with CGNAT.</p>
+                    </div>
                 </a>
-                <a href="https://linkedin.com/in/shayansaha85" target="_blank" title="LinkedIn" aria-label="LinkedIn">
-                    <img src="assets/linkedin.png" alt="LinkedIn" width="28" height="28" style="border-radius: 4px;">
+                <a href="blogs/blog-2.html">
+                    <time datetime="2026-07-09">July 9, 2026</time>
+                    <div>
+                        <h3>Synergizing Generative AI and Chaos Engineering</h3>
+                        <p>Exploring how the convergence of GenAI and Chaos Engineering presents a powerful paradigm for building exceptionally robust, self-healing systems.</p>
+                    </div>
                 </a>
-                <a href="https://x.com/shayansaha85" target="_blank" title="X" aria-label="X">
-                    <img src="assets/x.png" alt="X" width="28" height="28" style="border-radius: 4px;">
+                <a href="blogs/blog-1.html">
+                    <time datetime="2026-07-09">July 9, 2026</time>
+                    <div>
+                        <h3>The Evolution of Site Reliability Engineering</h3>
+                        <p>Exploring how SRE has transitioned from reactive system administration to proactive chaos engineering and AIOps.</p>
+                    </div>
                 </a>
-                <a href="https://reddit.com/user/shayansaha85" target="_blank" title="Reddit" aria-label="Reddit">
-                    <img src="assets/reddit.png" alt="Reddit" width="28" height="28" style="border-radius: 4px;">
-                </a>
-                <a href="https://bsky.app/profile/shayandev.bsky.social" target="_blank" title="Bluesky" aria-label="Bluesky">
-                    <img src="assets/bluesky.png" alt="Bluesky" width="28" height="28" style="border-radius: 4px;">
-                </a>
-                
             </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="wrap">
+            <h2>Something keeps falling over? Tell me about it.</h2>
+            <a class="email" href="mailto:shayansaha.con@gmail.com">shayansaha.con@gmail.com</a>
+            <div class="actions">
+                <a href="https://tally.so/r/5B50Kb" target="_blank" rel="noopener" class="button">Send a note</a>
+            </div>
+            <ul class="socials">
+                <li><a href="https://github.com/shayansaha85" target="_blank" rel="noopener">GitHub</a></li>
+                <li><a href="https://linkedin.com/in/shayansaha85" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://x.com/shayansaha85" target="_blank" rel="noopener">X</a></li>
+                <li><a href="https://reddit.com/user/shayansaha85" target="_blank" rel="noopener">Reddit</a></li>
+                <li><a href="https://bsky.app/profile/shayandev.bsky.social" target="_blank" rel="noopener">Bluesky</a></li>
+            </ul>
         </div>
     </footer>
 
     <script src="script.js"></script>
+    <script src="pile.js"></script>
 </body>
 </html>
-
