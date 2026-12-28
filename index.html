@@ -49,15 +49,13 @@
                     </div>
                 </div>
             </div>
-            <div class="pile">
-                <canvas id="pile" aria-hidden="true"></canvas>
-                <img id="pile-face" src="assets/my_dp.png" alt="" hidden>
-            </div>
+            <svg id="bridge" aria-hidden="true"></svg>
         </header>
-        <div class="wrap pile-bar" hidden>
-            <p>Click a disc to take it out, or drag one with your mouse. The others pick up its load, and a replacement drops in.</p>
-            <div class="legend"><span>Less load</span><span id="pile-legend"></span><span>More</span></div>
-            <button id="pile-remove" class="button">Take out the most loaded</button>
+        <div class="wrap bridge-bar" hidden>
+            <p>Move the load, or click a beam to cut it. The others take over until the repair is in.</p>
+            <label class="move">Load position <input id="bridge-load" type="range" min="4" max="96" value="50"></label>
+            <div class="legend"><span>Less force</span><span id="bridge-legend"></span><span>More</span></div>
+            <button id="bridge-cut" class="button">Cut the busiest beam</button>
         </div>
 
         <section id="about" class="section wrap" aria-label="About">
@@ -81,7 +79,7 @@
                             <dd>A chaos engineering tool for infrastructure, Kubernetes clusters, CI/CD pipelines and AI agents, with Game Days, test suites, scheduled experiments and reporting.</dd>
                         </div>
                         <div>
-                            <dt>GitHub migration for Sonova</dt>
+                            <dt>Enterprise GitHub migration</dt>
                             <dd>3,000 repositories moved end to end, using a custom audit and migration tool built on GitHub Enterprise Importer and a multi-threaded Git LFS migration tool.</dd>
                         </div>
                         <div>
@@ -97,8 +95,8 @@
                             <dd>Fetches and visualizes live software delivery performance data.</dd>
                         </div>
                         <div>
-                            <dt>Opsera and Forge AI</dt>
-                            <dd>A key role in deploying partner Opsera’s DevOps platform and Forge AI for multiple clients.</dd>
+                            <dt>DevOps platform rollouts</dt>
+                            <dd>A key role in deploying a partner’s DevOps platform and AI tooling for multiple clients.</dd>
                         </div>
                         <div>
                             <dt>SRE assessment</dt>
@@ -212,7 +210,7 @@
                 </div>
                 <div>
                     <dt>DevOps and CI/CD</dt>
-                    <dd>Jenkins, GitHub, GitLab, Docker, Terraform, Ansible, Opsera, Forge, GitHub Enterprise Importer, Git, DORA metrics</dd>
+                    <dd>Jenkins, GitHub, GitLab, Docker, Terraform, Ansible, GitHub Enterprise Importer, Git, DORA metrics</dd>
                 </div>
                 <div>
                     <dt>Cloud and AI</dt>
@@ -291,6 +289,6 @@
     </footer>
 
     <script src="script.js"></script>
-    <script src="pile.js"></script>
+    <script src="bridge.js"></script>
 </body>
 </html>
